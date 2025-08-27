@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yolobathandkitchen | 高端卫浴与厨房一体化解决方案</title>
+  <meta name="description" content="Yolobathandkitchen - 提供定制橱柜、卫浴设计、整体装修、智能家居集成的一体化解决方案。" />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#141a22;
+      --muted:#a1a1aa;
+      --text:#f1f5f9;
+      --brand:#c6a15b;   /* 高端金色 */
+      --accent:#4f9ef8;  /* 辅助蓝色 */
+      --ring:rgba(198,161,91,.35);
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.8rem 1.1rem;border-radius:14px;border:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));backdrop-filter:blur(6px);box-shadow:var(--shadow);color:var(--text);transition:.25s ease}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.6)}
+    .btn.primary{background:linear-gradient(180deg,rgba(198,161,91,.25),rgba(198,161,91,.1));border-color:rgba(198,161,91,.4)}
+    .pill{display:inline-flex;align-items:center;gap:.4rem;padding:.3rem .6rem;border-radius:999px;border:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:.82rem;background:rgba(255,255,255,.03)}
+    header{position:sticky;top:0;z-index:50;background:rgba(11,15,20,.6);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.05)}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:.7rem 0}
+    .nav a.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.1rem}
+    .nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+    .nav a.link{padding:.5rem .8rem;border-radius:10px;color:var(--muted)}
+    .nav a.link:hover{background:rgba(255,255,255,.06);color:var(--text)}
+
+    .hero{padding:72px 0 56px;position:relative;overflow:hidden}
+    .grid{display:grid;gap:1.2rem}
+    @media(min-width:900px){.grid.cols-2{grid-template-columns:1.1fr .9fr}}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:22px;padding:1.2rem;box-shadow:var(--shadow)}
+    .title{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:.2rem 0 .6rem}
+    .subtitle{color:var(--muted);font-size:1.05rem}
+    .hero-visual{aspect-ratio:16/10;border-radius:18px;position:relative;overflow:hidden;background:linear-gradient(180deg,#1b202a,#0b0f14)}
+    .badges{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0 1rem}
+
+    section{padding:56px 0}
+    h2{font-size:clamp(22px,3.6vw,32px);margin:0 0 1rem}
+    p{margin:.3rem 0 1rem}
+    .features{display:grid;gap:1rem}
+    @media(min-width:800px){.features{grid-template-columns:repeat(4,1fr)}}
+    .feature{padding:1rem;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06)}
+    .feature h3{margin:.4rem 0;font-size:1.05rem}
+    .muted{color:var(--muted)}
+
+    .contact form{display:grid;gap:.8rem}
+    input,textarea{width:100%;padding:.9rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:var(--text);outline:none}
+    input:focus,textarea:focus{box-shadow:0 0 0 6px var(--ring)}
+    textarea{min-height:140px}
+
+    footer{padding:42px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+    .footgrid{display:grid;gap:1rem}
+    @media(min-width:800px){.footgrid{grid-template-columns:1.2fr 1fr 1fr}}
+    .copyright{border-top:1px solid rgba(255,255,255,.06);margin-top:1.2rem;padding-top:1rem;text-align:center}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="logo" aria-label="网站 Logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" opacity=".3"/><path d="M6 13.5 10 17l8-10" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Yolobathandkitchen</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a class="link" href="#about">关于</a></li>
+          <li><a class="link" href="#services">服务</a></li>
+          <li><a class="link" href="#contact">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero grid cols-2">
+      <div class="card">
+        <span class="pill">🏆 高端家居 · 一体化方案</span>
+        <h1 class="title">高端卫浴与厨房一体化解决方案</h1>
+        <p class="subtitle">为客户打造兼具设计美学与功能性的整体空间，从橱柜、卫浴到智能家居，一站式实现。</p>
+        <div class="badges">
+          <span class="pill">定制橱柜</span>
+          <span class="pill">卫浴设计</span>
+          <span class="pill">整体装修</span>
+          <span class="pill">智能家居集成</span>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn primary" href="#contact">联系我们</a>
+          <a class="btn" href="#services">了解更多</a>
+        </div>
+      </div>
+      <div class="hero-visual card" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>关于我们</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <p>Yolobathandkitchen 专注于高端卫浴与厨房一体化解决方案，融合现代设计与智能科技，为客户打造舒适与美学兼具的家居体验。</p>
+          <p class="muted">我们的使命是让每一个家庭，都能享有高品质与个性化的空间。</p>
+        </div>
+        <div class="card">
+          <ul>
+            <li>✨ 定制化设计与施工</li>
+            <li>⚡ 高端选材与工艺</li>
+            <li>🏠 一站式整体家居方案</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <h2>我们的服务</h2>
+      <div class="features">
+        <div class="feature">
+          <div class="pill">橱柜</div>
+          <h3>定制橱柜</h3>
+          <p class="muted">根据空间与需求量身设计，打造独一无二的厨房体验。</p>
+        </div>
+        <div class="feature">
+          <div class="pill">卫浴</div>
+          <h3>卫浴设计</h3>
+          <p class="muted">融合美学与功能，呈现高端舒适的卫浴空间。</p>
+        </div>
+        <div class="feature">
+          <div class="pill">装修</div>
+          <h3>整体装修</h3>
+          <p class="muted">从设计到施工，全流程把控，省心省力。</p>
+        </div>
+        <div class="feature">
+          <div class="pill">智能</div>
+          <h3>智能家居集成</h3>
+          <p class="muted">灯光、安防、环境控制一体化，打造智慧生活。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2>联系我们</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <form onsubmit="sendEmail(event)">
+            <input type="text" name="name" placeholder="你的名字" required />
+            <input type="email" name="email" placeholder="你的邮箱" required />
+            <textarea name="message" placeholder="请留下你的需求…" required></textarea>
+            <button class="btn primary" type="submit">发送</button>
+            <p id="formStatus" class="muted" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="card">
+          <p class="muted">你可以通过以下方式与我们联系：</p>
+          <ul>
+            <li>📧 邮箱：<a href="mailto:yolobathandkitchen@gmail.com">yolobathandkitchen@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footgrid">
+      <div>
+        <strong>Yolobathandkitchen</strong>
+        <p class="muted">高端卫浴与厨房一体化解决方案</p>
+      </div>
+      <div>
+        <div class="muted">导航</div>
+        <ul>
+          <li><a href="#about">关于</a></li>
+          <li><a href="#services">服务</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="muted">更多</div>
+        <ul>
+          <li><a href="#">隐私政策</a></li>
+          <li><a href="#">使用条款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> Yolobathandkitchen — 保留所有权利</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendEmail(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      const subject = encodeURIComponent('网站联系 - ' + name);
+      const body = encodeURIComponent(`来自：${name} <${email}>\n\n内容：\n${message}`);
+      const mailto = `mailto:yolobathandkitchen@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('formStatus').textContent = '正在打开你的邮箱客户端…';
+      window.location.href = mailto;
+    }
+  </script>
+</body>
+</html>
